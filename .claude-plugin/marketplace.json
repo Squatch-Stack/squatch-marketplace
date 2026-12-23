@@ -1,0 +1,23 @@
+{
+  "name": "squatch-stack",
+  "description": "Plugins from Squatch Stack for Claude Code and Codex: Petnecto adoptable shelter pets, and Sidelight, a calm light to follow. Each connects to a server we run and installs no local code. Sidelight can send us an idea, only after you confirm it.",
+  "owner": { "name": "Squatch Stack", "url": "https://squatch.cc/" },
+  "plugins": [
+    {
+      "name": "petnecto",
+      "source": {
+        "source": "github",
+        "repo": "squatch-stack/petnecto-claude-plugin",
+        "sha": "c21077b9f82bed8b52b4cd1fdba1860cfa84d68b"
+      },
+      "description": "Find adoptable shelter pets with Petnecto and get the shelter's contact details. Read-only, no sign-in.",
+      "category": "lifestyle"
+    },
+    {
+      "name": "sidelight",
+      "source": "./plugins/sidelight",
+      "description": "A calm light to follow, side to side across a room or a lake at dawn, at the pace you choose. Free with no sign-in.",
+      "category": "lifestyle"
+    }
+  ]
+}

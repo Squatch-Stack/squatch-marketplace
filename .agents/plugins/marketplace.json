@@ -1,0 +1,22 @@
+{
+  "name": "squatch-stack",
+  "interface": { "displayName": "Squatch Stack" },
+  "plugins": [
+    {
+      "name": "petnecto",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/squatch-stack/petnecto-claude-plugin.git",
+        "sha": "c21077b9f82bed8b52b4cd1fdba1860cfa84d68b"
+      },
+      "policy": { "installation": "AVAILABLE", "authentication": "ON_USE" },
+      "category": "Lifestyle"
+    },
+    {
+      "name": "sidelight",
+      "source": { "source": "local", "path": "./plugins/sidelight" },
+      "policy": { "installation": "AVAILABLE", "authentication": "ON_USE" },
+      "category": "Lifestyle"
+    }
+  ]
+}

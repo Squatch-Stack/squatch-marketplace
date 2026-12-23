@@ -1,0 +1,17 @@
+{
+  "name": "sidelight",
+  "displayName": "Sidelight",
+  "version": "0.2.1",
+  "description": "A calm light to follow. A soft light moves side to side across a room or a lake at dawn, at the pace you choose. Free with no sign-in; signing in is optional. Connects to the Sidelight server and installs no local code.",
+  "author": { "name": "Squatch Stack", "url": "https://sidelight.org/" },
+  "homepage": "https://sidelight.org/",
+  "repository": "https://github.com/squatch-stack/squatch-marketplace",
+  "license": "MIT",
+  "icon": "./.claude-plugin/icon.png",
+  "documentationUrl": "https://sidelight.org/help",
+  "supportUrl": "https://sidelight.org/support",
+  "privacyPolicyUrl": "https://sidelight.org/privacy",
+  "termsOfServiceUrl": "https://sidelight.org/terms",
+  "keywords": ["sidelight", "calm", "light", "wind-down", "focus", "mcp"],
+  "mcpServers": { "sidelight": { "type": "http", "url": "https://mcp.sidelight.org" } }
+}
